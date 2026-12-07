@@ -1,0 +1,56 @@
+/* CSS Selectors */
+*{
+    margin:0;
+    font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    background-color:darkslateblue;
+    
+
+}
+/* Element Selectors */
+h2{
+    background-color:rgb(155, 155, 243);  
+    color: #ffffff;
+    padding: 10px; 
+   
+
+}
+h3{
+    color:rgb(255, 106, 0);
+    text-align:center;
+    word-spacing: 1px;
+    padding:10px;
+    
+}
+/* class selector */
+#name{
+    background-color:seagreen;
+    padding: 10px;
+    color:#ffffff;
+    width:max-content;
+    margin:auto;
+    border-radius: 15px;
+    
+}
+.det{
+    background-color: blanchedalmond;
+    padding: 10px;
+    margin: 10px;
+    box-shadow:2px 2px 7px saddlebrown;
+    border:3px solid seashell;
+    border-radius: 50px;
+}
+fieldset{
+    padding:15px;
+    margin:auto;
+    width: auto;
+    border-bottom-left-radius: 50px;
+    border-top-right-radius: 50px;
+    width:max-content;
+    height: max-content;
+    transition: 0.4s;
+    }
+    fieldset:hover{
+        transform: scale(1.1);
+        box-shadow: 1px 1px 20px cornflowerblue;
+        background-color:rgb(213, 222, 145);
+}

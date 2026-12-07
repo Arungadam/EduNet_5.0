@@ -1,0 +1,27 @@
+.card{
+    border:2px solid black;
+    width:150px;
+    padding:10px;
+}
+img{
+    width: 100%;
+
+}
+h3{
+    text-align: center;
+    padding:2px;
+
+}
+p{
+    text-align: center;
+}
+button{
+    text-align: center;
+    width:100%;
+    background-color: chocolate;
+
+}
+.content{
+    text-align: justify;
+    display: grid;
+}

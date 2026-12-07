@@ -1,0 +1,57 @@
+   <!DOCTYPE html>
+   <html lang="en">
+   <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+        <style>
+        h1{
+            text-align: center;
+            background-color: brown;
+            color: aliceblue;
+
+        }
+        .card{
+            padding:20px;
+            text-align: center;
+            border:2px solid black;
+            width:auto;
+            margin:auto;
+        }
+        body{
+            background-color:darkcyan;
+
+        }
+        input{
+            text-align: center;
+            padding:8px;
+        }
+        p{
+            background-color: blanchedalmond;
+        }
+        
+    </style>
+   </head>
+   <body>
+    <h1>Even or not</h1>
+    <div class="card">
+        <h2>Check Here</h2>
+        Enter the Number :
+        <input type="number" name="age" id="number">
+        <br><br>
+            <button onclick="check()">Check</button>
+            <p id="result"></p>
+    </div>
+    
+
+    <script>
+        function check(){
+            let number=document.getElementById('number').value
+            if (number%2==0){
+                document.getElementById('result').innerHTML="Even"
+            }
+            else{
+               document.getElementById('result').innerHTML="Odd"
+            }
+        }
+    </script>

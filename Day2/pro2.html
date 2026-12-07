@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registration Form</title>
+</head>
+<body bgcolor="lightgray">
+    <h1 align="center">Student Registration Form</h1>
+    <form><fieldset width=auto>
+        <legend align="left"><b><mark>Fill the form</mark></b></legend>
+        <table align="center">
+            <tr>
+                <td>Name </td>
+                <td><input type="text" name="name"></td>
+            </tr>
+            <tr>
+                <td>Roll no</td>
+                <td><input type="text" name="roll_no"></td>
+            </tr>
+            <tr>
+                <td>Father's Name</td>
+                <td><input type="text" name="father_name"></td>
+            </tr>
+            <tr>
+                <td>Date of Birth</td>
+                <td><input type="date" name="dob"></td>
+            </tr>
+            <tr>
+                <td>Mobile No</td>
+                <td><input type="number" name="mobile_no"></td>
+            </tr>
+            <tr>
+                <td>Email</td>
+                <td><input type="email" name="email"></td>
+            </tr>
+            <tr>
+                <td>Password</td>
+                <td><input type="password" name="password"></td>
+            </tr>
+            <tr>
+                <td>Gender</td>
+                <td>
+                    <input type="radio" name="gender" value="male"> Male
+                    <input type="radio" name="gender" value="female"> Female
+                </td>
+            </tr>
+            <tr>
+                <td>Department</td>
+                <td>
+                    <input type="checkbox" name="department" value="cse"> CSE
+                    <input type="checkbox" name="department" value="ece"> ECE
+                    <input type="checkbox" name="department" value="mech"> IT
+                    <input type="checkbox" name="department" value="civil"> Civil
+                    <input type="checkbox" name="department" value="eee"> EEE
+                </td>
+            </tr>
+            <tr>
+                <td>Course</td>
+                <td><select>
+                        <option value="">Select Course</option>
+                        <option value="btech">B.Tech</option>
+                        <option value="mtech">M.Tech</option>
+                        <option value="mba">MBA</option>
+                        <option value="msc">M.Sc</option>
+                
+                </select></td>
+            </tr>
+            <tr>
+                <td>Student Photo</td>
+                <td><input type="file" name="student_photo"></td>
+            </tr>
+            <tr>
+                <td>City</td>
+                <td><input type="text" name="city"></td>
+            </tr>
+            <tr>
+                <td>Address</td>
+                <td><textarea name="address" cols="30" rows="4"></textarea></td>
+            </tr>
+            <tr>
+                <td></td>
+                <td><button>Submit</button></td>
+            </tr>
+        </table>
+
+    </form>
+    </fieldset>
+</body>
+</html>

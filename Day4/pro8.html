@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student </title>
+    <style>
+        .highlight{
+            background-color:blueviolet;
+            transform:scale(1.1);
+            color:black;
+        }
+    </style>
+</head>
+<body>
+<div class="container">
+    <h1 id="title">Student Dashboard</h1>
+    <h2 id="message"></h2>
+    <input type="text" name="name" id="name"><br><br>
+    <button onclick="showname()">Show Name</button>
+</div>
+
+<hr>
+<h2>My Subjects</h2>
+<div class="card">Python</div>
+<div class="card">Java</div>
+<div class="card">HTML</div>
+<div class="card">CSS</div>
+<br>
+<button onclick="highlightCards()">Highlight Card</button>
+<script>
+    function showname(){
+        let name=document.getElementById('name').value
+        document.getElementById('message').innerHTML="Welcome"+" "+name
+    }
+    function highlightCards(){
+        let cards=document.getElementsByClassName('card')
+        for(let i=0; i < cards.length; i++){
+            cards[i].classList.toggle("highlight")
+        }
+    }
+    </script>
+</body>
+</html>

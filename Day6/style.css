@@ -1,0 +1,353 @@
+@import url("https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap");
+
+:root {
+    color-scheme: light;
+    --ink: #202820;
+    --muted: #788078;
+    --green: #376b50;
+    --green-dark: #294f3b;
+    --lime: #d7edaa;
+    --paper: #f5f7f2;
+    --line: #e8ebe4;
+    --white: #fff;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    min-width: 320px;
+    min-height: 100vh;
+    margin: 0;
+    padding: 28px 20px;
+    display: grid;
+    place-items: center;
+    background:
+        radial-gradient(ellipse at 50% 42%, rgba(223, 235, 205, 0.45), transparent 43%),
+        var(--paper);
+    color: var(--ink);
+    font-family: "DM Sans", sans-serif;
+}
+
+button {
+    font: inherit;
+}
+
+.game {
+    width: min(100%, 490px);
+}
+
+.topbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.brand {
+    display: inline-flex;
+    gap: 9px;
+    align-items: center;
+    color: var(--ink);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.14em;
+    text-decoration: none;
+}
+
+.brand-mark {
+    display: grid;
+    width: 27px;
+    height: 27px;
+    place-items: center;
+    border-radius: 9px;
+    background: var(--green);
+    color: var(--lime);
+    font-size: 16px;
+}
+
+.reset-button {
+    padding: 8px 12px;
+    border: 1px solid #e1e6dc;
+    border-radius: 8px;
+    background: rgba(255, 255, 255, 0.7);
+    color: #626b61;
+    cursor: pointer;
+    font-size: 12px;
+    transition: border-color 160ms ease, color 160ms ease, background 160ms ease;
+}
+
+.reset-button:hover {
+    border-color: var(--green);
+    background: var(--white);
+    color: var(--green-dark);
+}
+
+.intro {
+    margin: 38px 0 25px;
+    text-align: center;
+}
+
+.eyebrow {
+    margin: 0 0 10px;
+    color: var(--green);
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 0.2em;
+}
+
+h1,
+h2,
+p {
+    margin-top: 0;
+}
+
+h1 {
+    margin-bottom: 12px;
+    font-family: "Space Grotesk", sans-serif;
+    font-size: clamp(42px, 10vw, 58px);
+    font-weight: 600;
+    letter-spacing: -0.07em;
+    line-height: 0.98;
+}
+
+h1 span {
+    color: var(--green);
+}
+
+.intro-copy {
+    margin-bottom: 0;
+    color: var(--muted);
+    font-size: 13px;
+    line-height: 1.65;
+}
+
+.scoreboard {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 32px;
+    margin: 0 auto 20px;
+}
+
+.score {
+    display: grid;
+    gap: 3px;
+    text-align: center;
+}
+
+.score-label,
+.choice-caption {
+    color: var(--muted);
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 0.13em;
+}
+
+.score-value {
+    font-family: "Space Grotesk", sans-serif;
+    font-size: 27px;
+    font-weight: 600;
+    line-height: 1.1;
+}
+
+.score-divider {
+    margin-top: 12px;
+    color: #bbc1b7;
+    font-family: "Space Grotesk", sans-serif;
+    font-size: 21px;
+}
+
+.round-card {
+    min-height: 148px;
+    display: grid;
+    grid-template-columns: 1fr 1.1fr 1fr;
+    align-items: center;
+    padding: 19px 12px;
+    border: 1px solid rgba(232, 235, 228, 0.9);
+    border-radius: 18px;
+    background: rgba(255, 255, 255, 0.82);
+    box-shadow: 0 12px 35px rgba(48, 65, 45, 0.055);
+}
+
+.round-choice {
+    display: grid;
+    justify-items: center;
+    gap: 6px;
+    text-align: center;
+}
+
+.choice-caption {
+    font-size: 8px;
+}
+
+.choice-icon {
+    display: grid;
+    width: 46px;
+    height: 46px;
+    place-items: center;
+    border-radius: 14px;
+    background: #f1f4ee;
+    font-size: 24px;
+}
+
+.choice-name {
+    color: #667064;
+    font-size: 11px;
+    font-weight: 600;
+    text-transform: capitalize;
+}
+
+.round-message {
+    display: grid;
+    justify-items: center;
+    gap: 5px;
+    text-align: center;
+}
+
+.versus {
+    color: #a7afa3;
+    font-family: "Space Grotesk", sans-serif;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+}
+
+#round-message {
+    margin: 0;
+    color: var(--ink);
+    font-family: "Space Grotesk", sans-serif;
+    font-size: 15px;
+    font-weight: 600;
+}
+
+.round-hint {
+    color: var(--muted);
+    font-size: 10px;
+}
+
+.round-card.is-win .round-hint {
+    color: var(--green);
+}
+
+.round-card.is-loss .round-hint {
+    color: #b45d4e;
+}
+
+.moves {
+    margin-top: 26px;
+}
+
+.moves-heading {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    margin-bottom: 11px;
+}
+
+.moves-heading h2 {
+    margin-bottom: 0;
+    font-family: "Space Grotesk", sans-serif;
+    font-size: 15px;
+    font-weight: 600;
+}
+
+.moves-heading > span {
+    color: var(--muted);
+    font-size: 10px;
+}
+
+.move-options {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+}
+
+.move-button {
+    min-height: 88px;
+    display: grid;
+    align-content: center;
+    justify-items: center;
+    gap: 7px;
+    border: 1px solid #e5e9e1;
+    border-radius: 13px;
+    background: rgba(255, 255, 255, 0.74);
+    color: var(--ink);
+    cursor: pointer;
+    font-size: 12px;
+    font-weight: 600;
+    transition: transform 160ms ease, border-color 160ms ease, background 160ms ease, box-shadow 160ms ease;
+}
+
+.move-button:hover {
+    transform: translateY(-3px);
+    border-color: #aac39f;
+    background: var(--white);
+    box-shadow: 0 8px 18px rgba(48, 65, 45, 0.08);
+}
+
+.move-button:active {
+    transform: translateY(-1px);
+}
+
+.move-button:focus-visible,
+.reset-button:focus-visible {
+    outline: 3px solid rgba(55, 107, 80, 0.35);
+    outline-offset: 3px;
+}
+
+.move-icon {
+    font-size: 27px;
+    line-height: 1;
+}
+
+footer {
+    margin-top: 27px;
+    color: #9aa195;
+    font-size: 8px;
+    font-weight: 700;
+    letter-spacing: 0.17em;
+    text-align: center;
+}
+
+footer span {
+    margin-left: 4px;
+    color: #8aa17e;
+}
+
+@media (max-width: 400px) {
+    body {
+        padding: 22px 15px;
+    }
+
+    .intro {
+        margin-top: 30px;
+    }
+
+    .round-card {
+        min-height: 135px;
+        padding: 15px 7px;
+    }
+
+    .choice-caption {
+        font-size: 7px;
+    }
+
+    .choice-icon {
+        width: 40px;
+        height: 40px;
+    }
+
+    #round-message {
+        font-size: 13px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+        transition-duration: 0.01ms !important;
+    }
+}

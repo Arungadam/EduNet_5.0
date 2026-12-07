@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Right to Vote or Not</title>
+    <style>
+        h1{
+            text-align: center;
+            background-color: brown;
+            color: aliceblue;
+
+        }
+        .card{
+            padding:20px;
+            text-align: center;
+            border:2px solid black;
+            width:auto;
+            margin:auto;
+        }
+        body{
+            background-color: burlywood;
+
+        }
+        input{
+            text-align: center;
+            padding:8px;
+        }
+        
+    </style>
+</head>
+<body>
+    <h1>Eligible to Vote or Not</h1>
+    <div class="card">
+        <h2>Check Here</h2>
+        Enter the age :
+        <input type="number" name="age" id="age">
+        <br><br>
+            <button onclick="check()">Check</button>
+            <p id="result"></p>
+    </div>
+    
+
+    <script>
+        function check(){
+            let age=document.getElementById('age').value
+            if (age >=18){
+                document.getElementById('result').innerHTML="Eligible to Vote"
+            }
+            else{
+                document.getElementById('result').innerHTML="Not Eligible to Vote"
+            }
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,28 @@
+
+.box{
+    background-color: rgb(129, 84, 0);
+    padding:10px;
+    margin:10px;
+}
+.block{
+    display: block;
+    background-color: blueviolet;
+}
+.inline{
+    display: inline;
+    background-color: crimson;
+}
+.inline-block{
+    display: inline-block;
+    background-color: lightseagreen;
+    width:100px;
+    height: 100px;
+}
+.none{
+    display: none;
+    background-color: blue;
+}
+.flex{
+    display: flex;
+    background-color: chartreuse;
+}

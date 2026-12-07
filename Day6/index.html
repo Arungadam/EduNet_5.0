@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#f5f7f2">
+    <title>Rock Paper Scissors</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="game">
+        <header class="topbar">
+            <a class="brand" href="#" aria-label="Rock Paper Scissors home">
+                <span class="brand-mark" aria-hidden="true">✦</span>
+                <span>PLAYGROUND</span>
+            </a>
+            <button class="reset-button" id="reset-button" type="button">Reset score</button>
+        </header>
+
+        <section class="intro" aria-labelledby="game-title">
+            <p class="eyebrow">THE CLASSIC, REIMAGINED</p>
+            <h1 id="game-title">Rock Paper<br><span>Scissors</span></h1>
+            <p class="intro-copy">A little luck, a little strategy.<br>Make your move.</p>
+        </section>
+
+        <section class="scoreboard" aria-label="Score">
+            <div class="score">
+                <span class="score-label">YOU</span>
+                <span class="score-value" id="player-score" aria-live="polite">0</span>
+            </div>
+            <span class="score-divider" aria-hidden="true">:</span>
+            <div class="score">
+                <span class="score-label">COMPUTER</span>
+                <span class="score-value" id="computer-score" aria-live="polite">0</span>
+            </div>
+        </section>
+
+        <section class="round-card" aria-live="polite" aria-atomic="true">
+            <div class="round-choice">
+                <span class="choice-caption">YOUR PICK</span>
+                <span class="choice-icon" id="player-pick" aria-hidden="true">?</span>
+                <span class="choice-name" id="player-name">Waiting...</span>
+            </div>
+            <div class="round-message">
+                <span class="versus">VS</span>
+                <p id="round-message">Choose your move</p>
+                <span class="round-hint" id="round-hint">Best of luck!</span>
+            </div>
+            <div class="round-choice">
+                <span class="choice-caption">COMPUTER'S PICK</span>
+                <span class="choice-icon" id="computer-pick" aria-hidden="true">?</span>
+                <span class="choice-name" id="computer-name">Waiting...</span>
+            </div>
+        </section>
+
+        <section class="moves" aria-labelledby="moves-title">
+            <div class="moves-heading">
+                <h2 id="moves-title">Make your move</h2>
+                <span>Choose one to play</span>
+            </div>
+            <div class="move-options">
+                <button class="move-button" type="button" data-choice="rock" aria-label="Choose rock">
+                    <span class="move-icon" aria-hidden="true">✊</span>
+                    <span>Rock</span>
+                </button>
+                <button class="move-button" type="button" data-choice="paper" aria-label="Choose paper">
+                    <span class="move-icon" aria-hidden="true">✋</span>
+                    <span>Paper</span>
+                </button>
+                <button class="move-button" type="button" data-choice="scissors" aria-label="Choose scissors">
+                    <span class="move-icon" aria-hidden="true">✌️</span>
+                    <span>Scissors</span>
+                </button>
+            </div>
+        </section>
+
+        <footer>FIRST TO HAVE FUN WINS <span aria-hidden="true">✦</span></footer>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>

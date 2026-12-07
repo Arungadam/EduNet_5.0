@@ -1,0 +1,26 @@
+ body{
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            margin: 20px;
+            background-image: url('https://static.vecteezy.com/system/resources/thumbnails/074/031/677/small/nature-background-nature-wallpaper-scenic-mountain-landscape-with-a-clear-river-flowing-through-green-meadows-and-dense-pine-forests-photo.jpg');
+            background-size: cover;
+            background-repeat: no-repeat;
+            background-attachment: fixed;
+            
+
+        }
+        h1{
+            border: 2px solid rgb(39, 0, 132);
+            padding: 10px;
+            background-color:rgb(206, 143, 248)
+        }
+      
+        p{
+            margin-bottom: 20px;
+            background-image: url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR3CJS3yUNJzkdAU4GlhaCnOQC60oNNrLaGkNLDJLKqlA&s=10');
+            background-size: contain;
+            background-repeat: no-repeat;
+            
+            padding: 10px;
+            
+        }

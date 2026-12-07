@@ -1,0 +1,67 @@
+.box{
+    height: 100px;
+    width:100px;
+    border:2px solid black;
+    margin-bottom:5px;
+    text-align:center;
+    font-size: 5em;
+    border-radius: 50%;
+    transition: 0.4s;
+}
+#box1{
+    background-color: burlywood;
+    background-image: url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRG-ojS0aOxCml4eikE2YLHeCCUpasZ5cJ8R3_FfCCHsg&s');
+    background-repeat:repeat;
+    background-size: cover;
+
+
+
+}
+#box2{
+    background-color:crimson;
+    background-image: url('https://media.istockphoto.com/id/814423752/photo/eye-of-model-with-colorful-art-make-up-close-up.jpg?s=612x612&w=0&k=20&c=l15OdMWjgCKycMMShP8UK94ELVlEGvt7GmB_esHWPYE=');
+    background-repeat: no-repeat;
+    background-size: cover;
+
+}
+#box3{
+    background-color:aqua;
+    background-image: url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRIskXiis51E9dy9AuCWVRoGU_4sUYlwfjJUbFWRyESxA&s');
+    /* background-repeat: no-repeat; */
+    background-size: cover;
+
+}
+#box4{
+    background-color:darkcyan;
+    background-image: url('https://img.magnific.com/free-photo/closeup-shot-beautiful-butterfly-with-interesting-textures-orange-petaled-flower_181624-7640.jpg?semt=ais_hybrid&w=740&q=80');
+    background-repeat: no-repeat;
+    background-size: cover;
+
+}
+#box5{
+    background-color:lime;
+    background-image: url('https://static.gettyimages.com/display-sets/creative-landing/images/GettyImages-2278500954.jpg');
+    background-size: cover;
+
+}
+.container{
+    display: flex;
+    /* justify-content:space-evenly; */
+    /* flex-direction: row-reverse; */
+    /* flex-direction: column-reverse; */
+    flex-wrap: wrap;
+    gap: 10px;
+}   
+.box:hover{
+    transform: scale(1.2);
+}
+#box1:hover{
+
+    background-image: url('https://i0.wp.com/picjumbo.com/wp-content/uploads/tiger-eyes-looking-from-the-bushes-free-image.jpeg?h=800&quality=80');
+    background-size: cover;
+
+}
+#box2:hover{
+    background:url('https://youtube.com/shorts/ag7LXspyKho?si=bYaDIj6-DQFguOn8');
+    background-size: cover;
+}

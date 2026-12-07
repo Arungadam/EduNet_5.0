@@ -1,0 +1,56 @@
+body{
+    background-color:rgb(34, 2, 67);
+    padding:10px;
+    
+}
+header,footer{
+    background-color:rgb(247, 247, 247);
+    color:rgb(55, 98, 239);
+    padding:10px;
+    text-align:center;
+    width:100%;
+
+
+}
+h2{
+    color:aliceblue;
+    padding:10px;
+    text-align:center;
+}
+img{
+    transition: 0.8s;
+    border-radius: 10px;
+    box-shadow: 5px 10px 20px 5px rgb(183, 178, 184);  
+    padding: 25px;
+}
+img:hover{
+    transform: scale(1.1);
+    box-shadow: 10px 10px 20px 15px rgb(0, 170, 249);
+}
+marquee{
+    color:aliceblue;
+    font-size:20px;
+    padding:50px;
+    
+}
+a{
+    color:aliceblue;
+    text-decoration:none;
+
+}
+a{
+    img{
+        box-shadow: 5px 10px 20px 5px rgb(76, 76, 76);
+
+    }
+    img:hover{
+        transform: scale(1.2);
+        box-shadow: 5px 5px 20px 5px rgb(235, 252, 2);
+    }
+}
+section{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:space-around;
+    padding:10px;
+}
